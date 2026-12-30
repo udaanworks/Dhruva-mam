@@ -20,6 +20,7 @@ import {
   Mic,
   Building2,
   Users,
+  Linkedin,
 } from 'lucide-react';
 import {
   profile,
@@ -238,6 +239,15 @@ export default function App() {
                   </a>
                   <a href="#trajectory" className="link-editorial">
                     16-Year Growth Graph →
+                  </a>
+                  <a
+                    href={profile.linkedin}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="link-editorial"
+                    style={{ color: 'var(--ink-primary)', borderColor: 'var(--border-strong)' }}
+                  >
+                    <Linkedin size={15} /> LinkedIn
                   </a>
                 </div>
 
@@ -824,8 +834,19 @@ export default function App() {
               Silver Oak University, Ahmedabad · Bharat Scouts &amp; Guides · MSW &amp; B.Sc. IT
             </div>
           </div>
-          <div style={{ fontFamily: 'var(--font-mono)', fontSize: '0.76rem', color: 'var(--ink-muted)' }}>
-            Personal &amp; Professional Portfolio
+          <div style={{ display: 'flex', alignItems: 'center', gap: '18px', flexWrap: 'wrap' }}>
+            <a
+              href={profile.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="link-editorial"
+              style={{ fontSize: '0.84rem' }}
+            >
+              <Linkedin size={14} /> LinkedIn Profile
+            </a>
+            <div style={{ fontFamily: 'var(--font-mono)', fontSize: '0.76rem', color: 'var(--ink-muted)' }}>
+              Personal &amp; Professional Portfolio
+            </div>
           </div>
         </div>
       </footer>

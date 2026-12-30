@@ -6,6 +6,7 @@ export const profile = {
     'BSG Cell Coordinator & University Programme Coordinator at Silver Oak University, Ahmedabad — bridging IT & Social Work, Scouting, Theatre, and Rural Empowerment for over 7 years.',
   location: 'Ahmedabad, Gujarat, India',
   yearsExperience: '7+',
+  linkedin: 'https://www.linkedin.com/in/dhruva-bhatt-b494aa407/',
   photo: '/images/dhruva-portrait.jpg',
   philosophy:
     'Education is not limited to classrooms; it is about developing responsible individuals, inspiring leadership and creating positive change in society.',
